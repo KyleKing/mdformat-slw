@@ -1,6 +1,6 @@
 """An mdformat plugin for slw-style sentence wrapping."""
 
-__version__ = "0.4.0"
+__version__ = "0.4.1"
 
 __plugin_name__ = "slw"
 
